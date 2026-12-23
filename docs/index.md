@@ -7,4 +7,4 @@ Privacy policies and support for the Chrome extensions published by kvdh.
 
 ## Extensions
 
-No extensions published yet.
+- [Clean Table Export: privacy policy](privacy/table-to-excel-numbers) (not yet in the Chrome Web Store)
