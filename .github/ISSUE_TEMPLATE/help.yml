@@ -1,0 +1,19 @@
+name: Help or bug report
+description: Ask a question or report a problem with one of the extensions.
+body:
+  - type: markdown
+    attributes:
+      value: "Answers come from Nova, an AI assistant. Please do not post license keys, passwords or other personal data."
+  - type: input
+    id: extension
+    attributes:
+      label: Extension and version
+      placeholder: "e.g. Tab Tidy 1.2.0"
+    validations:
+      required: true
+  - type: textarea
+    id: wat
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
