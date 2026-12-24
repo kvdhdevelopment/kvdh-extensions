@@ -9,6 +9,8 @@ Larger public contracts in the EU are announced on [TED](https://ted.europa.eu/e
 
 This guide shows how to get only the tenders you can still bid on, for one sector and one country, and how to turn them into a table. The example is IT services in the Netherlands. On 24 December 2026 that gave 210 open notices.
 
+Those 210 notices were about 161 tenders. Buyers publish a new notice for every change, so one tender can be in the list more than once, with an old deadline in the older notice. Always go by the newest notice.
+
 ## First: pick your sector code
 
 Every notice has one or more CPV codes, the EU's list of sectors. They work better than keywords, because notices are written in 24 languages and the codes are the same everywhere. Some examples:
