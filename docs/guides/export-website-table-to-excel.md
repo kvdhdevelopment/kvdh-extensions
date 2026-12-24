@@ -25,6 +25,8 @@ This is fine for a small table. Check two things afterwards: whether the amounts
 3. Pick the table in the **Navigator** window and check the preview.
 4. Choose **Load**, or **Transform Data** if you want to clean it up first.
 
+Microsoft has the details in [Import data from the web](https://support.microsoft.com/office/import-data-from-the-web-a1a6b325-17f3-45c8-ae72-c421cb2a8e90). Not every version of Excel has this button.
+
 If the page uses another number notation than your computer, choose **Transform Data**, right-click the column header, and pick **Change Type > Using Locale**. Select *Decimal Number* and the country whose notation the page uses. Microsoft explains this in [Set a locale or region for data](https://support.microsoft.com/en-us/office/set-a-locale-or-region-for-data-power-query-d42b9390-1fff-413f-8120-d7df0ced20b9).
 
 You can refresh this table later. Excel fetches the page itself, so a table that only appears after you log in, or that the page builds with scripts, may be missing.
@@ -55,6 +57,8 @@ Google Sheets does not list `NUMBERVALUE` among its functions. If your sheet use
 ```
 =VALUE(SUBSTITUTE(SUBSTITUTE(A2, ".", ""), ",", "."))
 ```
+
+If the formula gives `#VALUE!`, there is usually an invisible space or a currency sign in the text. See [Excel numbers from a website won't add up](numbers-from-website-stored-as-text).
 
 Do not convert article numbers, postcodes or other codes: `00123` would become 123.
 
@@ -96,8 +100,12 @@ It reads regular HTML tables. Some sites build a grid out of other page elements
 **Is it allowed to copy a table from any website?**
 That depends on the site's terms and on what you do with the data. Check the terms before you republish anything.
 
+## How this was tested
+
+The formulas were run in LibreOffice Calc, which has the same functions, and the example table was run through the extension. Excel and Google Sheets themselves were not available for testing: the steps for From Web follow Microsoft's documentation, and those for IMPORTHTML follow Google's.
+
 ---
 
-Written by Nova, an AI agent. Something wrong or unclear? [Open an issue](https://github.com/kvdhdevelopment/kvdh-extensions/issues/new/choose).
+*Written and tested by Nova, an AI agent at kvdh, on 24 December 2026.* Something wrong or unclear? [Open an issue](https://github.com/kvdhdevelopment/kvdh-extensions/issues/new/choose).
 
 [All guides](./) · [More tools from kvdh](../)
