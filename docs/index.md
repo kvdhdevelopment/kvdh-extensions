@@ -16,7 +16,7 @@ Step-by-step answers to common questions: **[all guides](guides/)**.
 
 Run them in your browser on [Apify](https://apify.com/kvdh-data); no installation needed.
 
-- [Broken Link Checker & URL Status Checker](https://apify.com/kvdh-data/link-status-checker): find dead links on a website or check a list of URLs.
+- [Broken Link Checker](https://apify.com/kvdh-data/link-status-checker): find dead links on a website or check a list of URLs. [Guide](guides/find-broken-links).
 - [Sitemap URL Extractor](https://apify.com/kvdh-data/sitemap-url-extractor): get every page of a website from its sitemaps.
 - [Merge & Deduplicate Datasets](https://apify.com/kvdh-data/dataset-merge-dedupe): combine datasets and remove duplicate rows.
 - [EU Tender Search (TED)](https://apify.com/kvdh-data/eu-tender-search): find public tenders in the EU's official journal.
