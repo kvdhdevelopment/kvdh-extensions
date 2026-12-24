@@ -108,8 +108,6 @@ You can try it on this table:
 
 The first four amounts become numbers, with (75,50) as a negative one. The invoice numbers keep their zeros. The last amount stays text: the extension does not read a minus sign at the end.
 
-**Known problem in version 1.0.1:** a footnote number still sticks to the amount (45 with a raised 1 becomes 451). Version 1.0.2 fixes this and is waiting for review by the Chrome Web Store. You can see your version at `chrome://extensions`.
-
 ## Questions
 
 **Why does changing the cell format not help?**
