@@ -7,3 +7,5 @@ theme: jekyll-theme-primer
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
+# Addresses without .html, the same as our own links and the one in the Chrome Web Store.
+permalink: /:title
