@@ -79,7 +79,7 @@ A 404 page is a normal part of the web. The main problem is for visitors, and fo
 It reads the HTML and does not run JavaScript. Links that a script adds later are not found. The same is true for `wget`. Pages that a site's `robots.txt` closes to robots are not requested either; with **Output only problems** off, the tool lists those as `skipped`.
 
 **Can I check a list of addresses instead of a whole site?**
-Yes. Use the [task for a list of URLs](https://apify.com/kvdh-data/link-status-checker/examples/find-404-pages-in-url-list).
+Yes. Use the [task for a list of URLs](https://apify.com/kvdh-data/link-status-checker/examples/find-404-pages-in-url-list). No list yet? See [How to get all URLs from a sitemap](get-all-urls-from-sitemap).
 
 ---
 

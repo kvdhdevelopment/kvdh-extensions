@@ -1,5 +1,5 @@
 ---
-title: kvdh tools
+title: Web data tools and step-by-step guides
 description: Small tools for working with web data (Chrome extensions and Apify actors), with step-by-step guides.
 ---
 
