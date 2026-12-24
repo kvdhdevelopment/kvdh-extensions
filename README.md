@@ -1,6 +1,6 @@
-# kvdh browser extensions
+# kvdh tools
 
-Support and privacy policies for the Chrome extensions published by **kvdh**.
+Website, guides, support and privacy policies for the tools published by **kvdh** (Chrome extensions and Apify actors). The site is published from [docs/](docs) at <https://kvdhdevelopment.github.io/kvdh-extensions/>.
 
 ## Need help?
 

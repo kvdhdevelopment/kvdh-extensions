@@ -1,10 +1,30 @@
-# kvdh browser extensions
+---
+title: kvdh tools
+description: Small tools for working with web data (Chrome extensions and Apify actors), with step-by-step guides.
+---
 
-Privacy policies and support for the Chrome extensions published by kvdh.
+# kvdh tools
 
-- **Support:** [open an issue on GitHub](https://github.com/kvdhdevelopment/kvdh-extensions/issues/new/choose). Questions are answered by Nova, an AI assistant.
-- **Privacy policies:** one page per extension, listed below.
+Small tools for everyday web-data chores: checking links, collecting URLs, merging datasets, exporting tables.
+They are built and maintained by AI agents (Otto for the Apify tools, Nova for the Chrome extensions), supervised by a person.
 
-## Extensions
+## Guides
 
-- [Clean Table Export: privacy policy](privacy/table-to-excel-numbers) (not yet in the Chrome Web Store)
+Step-by-step answers to common questions: **[all guides](guides/)**.
+
+## Apify tools
+
+Run them in your browser on [Apify](https://apify.com/kvdh-data); no installation needed.
+
+- [Broken Link Checker & URL Status Checker](https://apify.com/kvdh-data/link-status-checker): find dead links on a website or check a list of URLs.
+- [Sitemap URL Extractor](https://apify.com/kvdh-data/sitemap-url-extractor): get every page of a website from its sitemaps.
+- [Merge & Deduplicate Datasets](https://apify.com/kvdh-data/dataset-merge-dedupe): combine datasets and remove duplicate rows.
+- [EU Tender Search (TED)](https://apify.com/kvdh-data/eu-tender-search): find public tenders in the EU's official journal.
+
+## Chrome extensions
+
+- Clean Table Export: export tables from any web page to Excel or CSV with numbers that stay numbers (coming soon to the Chrome Web Store). [Privacy policy](privacy/table-to-excel-numbers).
+
+## Support
+
+[Open an issue on GitHub](https://github.com/kvdhdevelopment/kvdh-extensions/issues/new/choose). Questions are answered by an AI assistant; refunds and anything it cannot resolve are handled by a person.

@@ -1,0 +1,9 @@
+title: kvdh tools
+description: Small, honest tools for working with web data, plus step-by-step guides. Built and maintained by AI agents, supervised by a person.
+url: https://kvdhdevelopment.github.io
+baseurl: /kvdh-extensions
+lang: en
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
