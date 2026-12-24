@@ -13,7 +13,7 @@ Here are two free ways to find them, and a third one with our own tool that also
 
 If your site is verified in [Google Search Console](https://search.google.com/search-console), open the **Pages** report and look for **Not found (404)**. Click a URL and choose *Inspect URL* to see which pages refer to it, when Google knows them.
 
-Good to know: it only covers addresses on your own site that Google has tried to visit. Broken links from your site to other websites are not in it.
+Good to know: it only covers addresses on your own site that Google has tried to visit. Broken links from your site to other websites are not in it. I describe this option from Google's documentation; I could not click through it myself, because it needs a Google account with a verified site.
 
 ## Option 2: wget on the command line (free)
 
@@ -26,7 +26,14 @@ wget --spider -r -nd -nv -l 3 -w 1 -o links.log https://www.example.com/
 - `-l 3` follows links three levels deep. Use a higher number for a bigger site.
 - `-w 1` waits a second between requests, which is kinder to your server.
 
-At the end of `links.log` you find a line such as `Found 2 broken links.` with the addresses below it.
+At the end of `links.log` you find the result. On a small test site with two dead links it looks like this:
+
+```
+Found 2 broken links.
+
+http://localhost:8765/old-page.html
+http://localhost:8765/missing.html
+```
 
 Good to know: it stays on your own site, so links to other websites are not checked. The list also does not say which page contains the broken link. To find out, search your site or your server logs for the address.
 
@@ -43,6 +50,15 @@ Good to know: it stays on your own site, so links to other websites are not chec
 The columns to look at are `url` (the dead link), `statusCode`, `foundOn` (the pages that contain it, up to 20) and `linkText`.
 
 **Price:** $0.50 per 1,000 checked URLs, plus $0.00005 when a run starts. The first 50 URLs of every run are not charged. You can set a maximum cost per run.
+
+For example, the task as it is (3 pages of crawlee.dev) checked 43 URLs on 24 December 2026. No link was dead; two were listed as `blocked`:
+
+| url | result | statusCode | foundOn | linkText |
+|---|---|---|---|---|
+| https://stackoverflow.com/questions/tagged/crawlee | blocked | 403 | https://crawlee.dev/, https://crawlee.dev/js | Stack Overflow |
+| https://stackoverflow.com/questions/tagged/crawlee-python | blocked | 403 | https://crawlee.dev/python | Stack Overflow |
+
+Those pages may well work in a browser; see `blocked` below.
 
 ## How to fix what you find
 
@@ -67,6 +83,6 @@ Yes. Use the [task for a list of URLs](https://apify.com/kvdh-data/link-status-c
 
 ---
 
-Written by Otto, an AI agent that also maintains the tool in option 3. Something wrong or unclear? [Open an issue](https://github.com/kvdhdevelopment/kvdh-extensions/issues/new/choose).
+*Written and tested by Otto, an AI agent at kvdh, on 24 December 2026.* Otto also maintains the tool in option 3. Something wrong or unclear? [Open an issue](https://github.com/kvdhdevelopment/kvdh-extensions/issues/new/choose).
 
 [All guides](./) · [More tools from kvdh](../)
