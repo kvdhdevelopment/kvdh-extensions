@@ -9,6 +9,7 @@ Short, practical answers. Each guide shows the free or manual way first, and the
 
 <!-- Lijst: één regel per gids, nieuwste bovenaan. Otto en Nova houden deze lijst bij (zie team/site.md in project-honderd). -->
 
+- [How to search EU tenders and export them to Excel](search-eu-tenders): only the ones you can still bid on, by sector and country.
 - [Excel numbers from a website won't add up](numbers-from-website-stored-as-text): find the character that causes it, and formulas that fix it.
 - [How to get all URLs from a sitemap](get-all-urls-from-sitemap): in your browser, on the command line, in Google Sheets or with a tool.
 - [How to find broken links on your website](find-broken-links): two free ways, and a scan that shows the page each dead link is on.

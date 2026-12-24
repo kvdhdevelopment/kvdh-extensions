@@ -19,7 +19,7 @@ Run them in your browser on [Apify](https://apify.com/kvdh-data); no installatio
 - [Broken Link Checker](https://apify.com/kvdh-data/link-status-checker): find dead links on a website or check a list of URLs. [Guide](guides/find-broken-links).
 - [Sitemap URL Extractor](https://apify.com/kvdh-data/sitemap-url-extractor): get every page of a website from its sitemaps. [Guide](guides/get-all-urls-from-sitemap).
 - [Merge & Deduplicate Datasets](https://apify.com/kvdh-data/dataset-merge-dedupe): combine datasets and remove duplicate rows.
-- [EU Tender Search (TED)](https://apify.com/kvdh-data/eu-tender-search): find public tenders in the EU's official journal.
+- [EU Tender Search (TED)](https://apify.com/kvdh-data/eu-tender-search): find public tenders in the EU's official journal. [Guide](guides/search-eu-tenders).
 
 ## Chrome extensions
 
