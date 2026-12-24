@@ -9,6 +9,8 @@ Short, practical answers. Each guide shows the free or manual way first, and the
 
 <!-- Lijst: één regel per gids, nieuwste bovenaan. Otto en Nova houden deze lijst bij (zie team/site.md in project-honderd). -->
 
+- [How to export a table from a website to Excel](export-website-table-to-excel): three free ways, and how to fix numbers that arrive as text.
+
 New guides are added every week.
 
 [Back to kvdh tools](../)

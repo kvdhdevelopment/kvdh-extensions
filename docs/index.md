@@ -23,7 +23,7 @@ Run them in your browser on [Apify](https://apify.com/kvdh-data); no installatio
 
 ## Chrome extensions
 
-- Clean Table Export: export tables from any web page to Excel or CSV with numbers that stay numbers (coming soon to the Chrome Web Store). [Privacy policy](privacy/table-to-excel-numbers).
+- [Clean Table Export](https://chromewebstore.google.com/detail/jijgbebnofnidnanefcjlkgmpodnnegc): export HTML tables from a web page to CSV (free) or to Excel with real numbers (Pro). [Guide](guides/export-website-table-to-excel) · [Privacy policy](privacy/table-to-excel-numbers).
 
 ## Support
 
