@@ -48,9 +48,15 @@ Changing the cell format to "Number" does not convert text that is already there
 | 1.234,56 | `=NUMBERVALUE(A2, ",", ".")` | 1234.56 |
 | 1,234.56 | `=NUMBERVALUE(A2, ".", ",")` | 1234.56 |
 
-If your computer uses a decimal comma, Excel and Sheets expect semicolons between the parts of a formula: `=NUMBERVALUE(A2; ","; ".")`.
+If your computer uses a decimal comma, Excel expects semicolons between the parts of a formula: `=NUMBERVALUE(A2; ","; ".")`.
 
-Do not use it on article numbers, postcodes or other codes: `00123` would become 123.
+Google Sheets does not list `NUMBERVALUE` among its functions. If your sheet uses a decimal point, this turns `1.234,56` into 1234.56: remove the dots first, then change the comma into a dot.
+
+```
+=VALUE(SUBSTITUTE(SUBSTITUTE(A2, ".", ""), ",", "."))
+```
+
+Do not convert article numbers, postcodes or other codes: `00123` would become 123.
 
 ## The quicker way: Clean Table Export
 
@@ -76,7 +82,7 @@ In the Excel file, the prices and percentages are numbers you can add up, and th
 ## Questions
 
 **Why does my column add up to 0?**
-The cells contain text. Use `NUMBERVALUE` as shown above, or import the page with the right locale.
+The cells contain text. Convert them with a formula as shown above, or import the page with the right locale.
 
 **Why did 00123 turn into 123?**
 The spreadsheet treated the code as a number. Format the column as text before you paste, or in Power Query set the column type to *Text*.
