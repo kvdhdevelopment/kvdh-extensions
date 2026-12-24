@@ -94,7 +94,7 @@ An error is easy to spot. These are not:
 2. Choose a table. In the preview, green cells will be real numbers; the rest stays text.
 3. Click **Excel (.xlsx)**.
 
-The Excel file is part of Pro ($9 once, no subscription). The preview is free, and so are copying and CSV, but those give you the text as it is on the page, so you would still need the steps above.
+The Excel file is part of Pro ($9 once plus any VAT or sales tax, no subscription). The preview is free, and so are copying and CSV, but those give you the text as it is on the page, so you would still need the steps above.
 
 You can try it on this table:
 

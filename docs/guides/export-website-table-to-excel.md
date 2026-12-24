@@ -69,7 +69,7 @@ Do not convert article numbers, postcodes or other codes: `00123` would become 1
 1. Add the extension to Chrome and open the page with the table.
 2. Click the extension's icon. It lists the tables it found.
 3. Choose a table. In the preview, green cells will be real numbers in the Excel file; the rest stays text.
-4. Click **Copy** or **Download CSV** (both free), or **Excel (.xlsx)** (Pro, $9 once, no subscription).
+4. Click **Copy** or **Download CSV** (both free), or **Excel (.xlsx)** (Pro, $9 once plus any VAT or sales tax, no subscription).
 
 **What is free and what is not:** copying and CSV give you the cell text as it is on the page, so you may still need the repair step above. The conversion to real numbers is in the Excel file, which is part of Pro. Pro can also put all tables of a page in one workbook.
 
