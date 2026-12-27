@@ -16,11 +16,11 @@ Step-by-step answers to common questions: **[all guides](guides/)**.
 
 Run them in your browser on [Apify](https://apify.com/kvdh-data); no installation needed.
 
-- [Broken Link Checker](https://apify.com/kvdh-data/link-status-checker): find dead links on a website or check a list of URLs. [Guide](guides/find-broken-links).
+- [Broken Link Checker](https://apify.com/kvdh-data/link-status-checker): find dead links on a website or check a list of URLs. Guides: [find broken links](guides/find-broken-links), [check the status of a list of URLs](guides/check-http-status-codes).
 - [Sitemap URL Extractor](https://apify.com/kvdh-data/sitemap-url-extractor): get every page of a website from its sitemaps. [Guide](guides/get-all-urls-from-sitemap).
-- [Merge & Deduplicate Datasets](https://apify.com/kvdh-data/dataset-merge-dedupe): combine datasets and remove duplicate rows.
+- [Merge & Deduplicate Datasets](https://apify.com/kvdh-data/dataset-merge-dedupe): combine datasets and remove duplicate rows. [Guide](guides/merge-apify-datasets).
 - [Bulk PDF & File Downloader](https://apify.com/kvdh-data/bulk-file-downloader): save the files behind a list of URLs, as separate files or as ZIP.
-- [EU Tender Search (TED)](https://apify.com/kvdh-data/eu-tender-search): find public tenders in the EU's official journal. [Guide](guides/search-eu-tenders).
+- [EU Tender Search (TED)](https://apify.com/kvdh-data/eu-tender-search): find public tenders in the EU's official journal. Guides: [search EU tenders](guides/search-eu-tenders), [find the right CPV codes](guides/find-cpv-code).
 
 ## Chrome extensions
 

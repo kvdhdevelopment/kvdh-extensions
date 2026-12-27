@@ -25,6 +25,8 @@ Every notice has one or more CPV codes, the EU's list of sectors. They work bett
 
 A code that ends in zeros also finds the codes below it: a search for 72000000 returned notices with 72416000 as well.
 
+Not sure which code fits your work? See [how to find the right CPV codes](find-cpv-code).
+
 ## Option 1: the TED website (free)
 
 1. Open [Expert search](https://ted.europa.eu/en/expert-search) on TED.
