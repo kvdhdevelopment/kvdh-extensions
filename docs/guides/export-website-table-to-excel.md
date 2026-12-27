@@ -64,7 +64,7 @@ Do not convert article numbers, postcodes or other codes: `00123` would become 1
 
 ## The quicker way: Clean Table Export
 
-[Clean Table Export](https://chromewebstore.google.com/detail/jijgbebnofnidnanefcjlkgmpodnnegc) is our own Chrome extension. It reads the table from the page as you see it in your browser, so it also works on pages behind your login. The table does not leave your browser.
+[Clean Table Export](https://chromewebstore.google.com/detail/jijgbebnofnidnanefcjlkgmpodnnegc?utm_source=kvdh-site&utm_medium=guide&utm_campaign=export-table) is our own Chrome extension. It reads the table from the page as you see it in your browser, so it also works on pages behind your login. The table does not leave your browser.
 
 1. Add the extension to Chrome and open the page with the table.
 2. Click the extension's icon. It lists the tables it found.

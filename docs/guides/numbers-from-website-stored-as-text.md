@@ -88,7 +88,7 @@ An error is easy to spot. These are not:
 
 ## The quicker way: Clean Table Export
 
-[Clean Table Export](https://chromewebstore.google.com/detail/jijgbebnofnidnanefcjlkgmpodnnegc) is our own Chrome extension. It converts the amounts while it exports the table, and leaves a cell as text when it cannot read it as a number.
+[Clean Table Export](https://chromewebstore.google.com/detail/jijgbebnofnidnanefcjlkgmpodnnegc?utm_source=kvdh-site&utm_medium=guide&utm_campaign=numbers-as-text) is our own Chrome extension. It converts the amounts while it exports the table, and leaves a cell as text when it cannot read it as a number.
 
 1. Open the page with the table and click the extension's icon.
 2. Choose a table. In the preview, green cells will be real numbers; the rest stays text.
