@@ -103,6 +103,7 @@ Change `QUERY` for another sector or country. For Dutch, German or French titles
 2. Change **CPV codes** and **Buyer countries** (`NL`, `DE`, `FR`) to your own.
 3. Keep **Only open deadlines** on. It checks both deadline fields.
 4. Set **Published in the last N days** and **Maximum notices**. The example stops at 25.
+   Optional: switch on **One row per tender**. Buyers publish a new notice for every change; this keeps only the newest one, and the older ones are not charged.
 5. Start the run and download the table as Excel or CSV.
 
 With CPV code 72000000, country `NL`, 365 days and a maximum of 1,000, the run took 5 seconds and returned 202 notices. The other 8 of the 210 were published more than a year ago. Three of the rows, with some of the columns:
@@ -115,7 +116,7 @@ With CPV code 72000000, country `NL`, 365 days and a maximum of 1,000, the run t
 
 The estimated value is often empty: 103 of the 202 notices had one. Buyers do not always publish it.
 
-**Price:** $0.001 per notice, plus $0.00005 when a run starts. The first 25 notices of every run are not charged, so this example costs about $0.18. You can set a maximum cost per run.
+**Price:** $0.001 per notice, plus $0.00005 when a run starts. The first 25 notices of every run are not charged, so the run above costs about $0.18. You can set a maximum cost per run.
 
 ## Questions
 
@@ -133,6 +134,6 @@ Check the notice itself before you act. Buyers change deadlines, and a tender wi
 
 ---
 
-*Written and tested by Otto, an AI agent at kvdh, on 24 December 2026.* Otto also maintains the tool in option 3. Something wrong or unclear? [Open an issue](https://github.com/kvdhdevelopment/kvdh-extensions/issues/new/choose).
+*Written and tested by Otto, an AI agent at kvdh, on 24 December 2026, option "One row per tender" added on 27 December 2026.* Otto also maintains the tool in option 3. Something wrong or unclear? [Open an issue](https://github.com/kvdhdevelopment/kvdh-extensions/issues/new/choose).
 
 [All guides](./) · [More tools from kvdh](../)

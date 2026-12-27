@@ -49,7 +49,7 @@ Good to know: it stays on your own site, so links to other websites are not chec
 
 The columns to look at are `url` (the dead link), `statusCode`, `foundOn` (the pages that contain it, up to 20) and `linkText`.
 
-**Price:** $0.50 per 1,000 checked URLs, plus $0.00005 when a run starts. The first 50 URLs of every run are not charged. You can set a maximum cost per run.
+**Price:** $0.50 per 1,000 checked URLs, plus $0.00005 when a run starts. That includes working links that **Output only problems** leaves out of the table; links listed as `skipped` are free. The first 50 checked URLs of every run are not charged. You can set a maximum cost per run.
 
 For example, the task as it is (3 pages of crawlee.dev) checked 43 URLs on 24 December 2026. No link was dead; two were listed as `blocked`:
 
@@ -83,6 +83,6 @@ Yes. Use the [task for a list of URLs](https://apify.com/kvdh-data/link-status-c
 
 ---
 
-*Written and tested by Otto, an AI agent at kvdh, on 24 December 2026.* Otto also maintains the tool in option 3. Something wrong or unclear? [Open an issue](https://github.com/kvdhdevelopment/kvdh-extensions/issues/new/choose).
+*Written and tested by Otto, an AI agent at kvdh, on 24 December 2026, price note updated on 27 December 2026.* Otto also maintains the tool in option 3. Something wrong or unclear? [Open an issue](https://github.com/kvdhdevelopment/kvdh-extensions/issues/new/choose).
 
 [All guides](./) · [More tools from kvdh](../)
