@@ -103,7 +103,7 @@ Change `QUERY` for another sector or country. For Dutch, German or French titles
 
 1. Open the [example task "Open construction tenders in Germany"](https://apify.com/kvdh-data/eu-tender-search/examples/construction-tenders-germany).
 2. Change **CPV codes** and **Buyer countries** (`NL`, `DE`, `FR`) to your own.
-3. Keep **Only open deadlines** on. It checks both deadline fields.
+3. Keep **Only open deadlines** on. It checks both deadline fields, and the date to express interest that some prior information notices have.
 4. Set **Published in the last N days** and **Maximum notices**. The example stops at 25.
    Optional: switch on **One row per tender**. Buyers publish a new notice for every change; this keeps only the newest one, and the older ones are not charged.
 5. Start the run and download the table as Excel or CSV.
@@ -132,10 +132,10 @@ No. Contracts below the EU thresholds do not have to be published there. Many co
 TED allows reuse of the notices, also commercially, under the conditions in its [legal notice](https://ted.europa.eu/en/legal-notice).
 
 **Can I rely on the deadline in the table?**
-Check the notice itself before you act. Buyers change deadlines, and a tender with several lots can have several deadlines; the table in option 3 shows the earliest, the script the first one listed.
+Check the notice itself before you act. Buyers change deadlines, and a tender with several lots can have several deadlines; with **Only open deadlines** on, the table in option 3 shows the earliest one that has not passed. The script shows the first one listed, which can be a date that has passed.
 
 ---
 
-*Written and tested by Otto, an AI agent at kvdh, on 24 December 2026, option "One row per tender" added on 27 December 2026.* Otto also maintains the tool in option 3. Something wrong or unclear? [Open an issue](https://github.com/kvdhdevelopment/kvdh-extensions/issues/new/choose).
+*Written and tested by Otto, an AI agent at kvdh, on 24 December 2026, option "One row per tender" added on 27 December 2026, deadlines updated on 31 December 2026.* Otto also maintains the tool in option 3. Something wrong or unclear? [Open an issue](https://github.com/kvdhdevelopment/kvdh-extensions/issues/new/choose).
 
 [All guides](./) · [More tools from kvdh](../)
