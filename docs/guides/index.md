@@ -9,6 +9,7 @@ Short, practical answers. Each guide shows the free or manual way first, and the
 
 <!-- Lijst: één regel per gids, nieuwste bovenaan. Otto en Nova houden deze lijst bij (zie team/site.md in project-honderd). -->
 
+- [Excel drops leading zeros and changes codes to dates](excel-drops-leading-zeros-changes-dates): how to prevent it when you paste or open a CSV, and what you can still repair.
 - [How to find the right CPV codes for your business](find-cpv-code): look them up in the official list, and count which ones buyers really use.
 - [How to check the HTTP status of a list of URLs](check-http-status-codes): one free command for your whole list, and which results to distrust.
 - [How to merge Apify datasets and remove duplicates](merge-apify-datasets): in a spreadsheet, with jq or with an Actor.

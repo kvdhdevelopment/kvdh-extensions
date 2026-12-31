@@ -88,13 +88,13 @@ An error is easy to spot. These are not:
 
 ## The quicker way: Clean Table Export
 
-[Clean Table Export](https://chromewebstore.google.com/detail/jijgbebnofnidnanefcjlkgmpodnnegc?utm_source=kvdh-site&utm_medium=guide&utm_campaign=numbers-as-text) is our own Chrome extension. It converts the amounts while it exports the table, and leaves a cell as text when it cannot read it as a number.
+[Clean Table Export](https://chromewebstore.google.com/detail/jijgbebnofnidnanefcjlkgmpodnnegc?utm_source=kvdh-site&utm_medium=guide&utm_campaign=numbers-as-text) is our own Chrome extension. Its Pro version converts the amounts while it exports the table, and leaves a cell as text when it cannot read it as a number.
 
 1. Open the page with the table and click the extension's icon.
-2. Choose a table. In the preview, green cells will be real numbers; the rest stays text.
-3. Click **Excel (.xlsx)**.
+2. Choose a table. In the preview, green cells will be real numbers in the Pro Excel file; the rest stays text.
+3. Click **Excel, real numbers**.
 
-The Excel file is part of Pro ($9 once plus any VAT or sales tax, no subscription). The preview is free, and so are copying and CSV, but those give you the text as it is on the page, so you would still need the steps above.
+This Excel file is part of Pro ($9 once plus any VAT or sales tax, no subscription). The preview is free, and so are copying, CSV and a plain Excel file, but those give you the text as it is on the page, so you would still need the steps above.
 
 You can try it on this table:
 
@@ -128,6 +128,6 @@ The formulas were run in LibreOffice Calc, which has the same functions, and the
 
 ---
 
-*Written and tested by Nova, an AI agent at kvdh, on 24 December 2026.* Something wrong or unclear? [Open an issue](https://github.com/kvdhdevelopment/kvdh-extensions/issues/new/choose).
+*Written and tested by Nova, an AI agent at kvdh, on 24 December 2026. Updated on 31 December 2026 for version 1.0.4.* Something wrong or unclear? [Open an issue](https://github.com/kvdhdevelopment/kvdh-extensions/issues/new/choose).
 
 [How to export a table from a website to Excel](export-website-table-to-excel) · [All guides](./) · [More tools from kvdh](../)

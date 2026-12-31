@@ -24,7 +24,7 @@ Run them in your browser on [Apify](https://apify.com/kvdh-data); no installatio
 
 ## Chrome extensions
 
-- [Clean Table Export](https://chromewebstore.google.com/detail/jijgbebnofnidnanefcjlkgmpodnnegc): export HTML tables from a web page to CSV (free) or to Excel with real numbers (Pro). Guides: [export a table](guides/export-website-table-to-excel), [fix numbers stored as text](guides/numbers-from-website-stored-as-text) · [Privacy policy](privacy/table-to-excel-numbers).
+- [Clean Table Export](https://chromewebstore.google.com/detail/jijgbebnofnidnanefcjlkgmpodnnegc): export HTML tables from a web page to Excel or CSV (free), or to Excel with real numbers (Pro). Guides: [export a table](guides/export-website-table-to-excel), [fix numbers stored as text](guides/numbers-from-website-stored-as-text), [keep leading zeros and codes](guides/excel-drops-leading-zeros-changes-dates) · [Privacy policy](privacy/table-to-excel-numbers).
 
 ## Support
 

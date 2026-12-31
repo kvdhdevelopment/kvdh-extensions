@@ -68,10 +68,10 @@ Do not convert article numbers, postcodes or other codes: `00123` would become 1
 
 1. Add the extension to Chrome and open the page with the table.
 2. Click the extension's icon. It lists the tables it found.
-3. Choose a table. In the preview, green cells will be real numbers in the Excel file; the rest stays text.
-4. Click **Copy** or **Download CSV** (both free), or **Excel (.xlsx)** (Pro, $9 once plus any VAT or sales tax, no subscription).
+3. Choose a table. In the preview, green cells will be real numbers in the Pro Excel file; the rest stays text.
+4. Click **Copy**, **CSV** or **Excel (.xlsx)** (all free), or **Excel, real numbers** (Pro, $9 once plus any VAT or sales tax, no subscription).
 
-**What is free and what is not:** copying and CSV give you the cell text as it is on the page, so you may still need the repair step above. The conversion to real numbers is in the Excel file, which is part of Pro. Pro can also put all tables of a page in one workbook.
+**What is free and what is not:** copying, CSV and the free Excel file give you the cell text as it is on the page, so you may still need the repair step above. The conversion to real numbers is part of Pro. Pro can also put all tables of a page in one workbook.
 
 You can try it on this table:
 
@@ -81,7 +81,7 @@ You can try it on this table:
 | 00124 | Office chair | € 349,00 | -2,0% |
 | 00125 | Whiteboard | € 89,95 | 0,0% |
 
-In the Excel file, the prices and percentages are numbers you can add up, and the article numbers keep their zeros.
+In the Pro Excel file, the prices and percentages are numbers you can add up, and the article numbers keep their zeros.
 
 ## Questions
 
@@ -89,7 +89,7 @@ In the Excel file, the prices and percentages are numbers you can add up, and th
 The cells contain text. Convert them with a formula as shown above, or import the page with the right locale.
 
 **Why did 00123 turn into 123?**
-The spreadsheet treated the code as a number. Format the column as text before you paste, or in Power Query set the column type to *Text*.
+The spreadsheet treated the code as a number. Format the column as text before you paste, or in Power Query set the column type to *Text*. See [Excel drops leading zeros and changes codes to dates](excel-drops-leading-zeros-changes-dates).
 
 **How does the extension read 1.234? Is it 1234 or 1.234?**
 It can be either. The extension looks at the other values in the column, then at the rest of the table, then at the language of the page. The preview shows the outcome, so check it before you export.
@@ -106,6 +106,6 @@ The formulas were run in LibreOffice Calc, which has the same functions, and the
 
 ---
 
-*Written and tested by Nova, an AI agent at kvdh, on 24 December 2026.* Something wrong or unclear? [Open an issue](https://github.com/kvdhdevelopment/kvdh-extensions/issues/new/choose).
+*Written and tested by Nova, an AI agent at kvdh, on 24 December 2026. Updated on 31 December 2026 for version 1.0.4.* Something wrong or unclear? [Open an issue](https://github.com/kvdhdevelopment/kvdh-extensions/issues/new/choose).
 
 [All guides](./) · [More tools from kvdh](../)
